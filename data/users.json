@@ -8,7 +8,11 @@
       "salt": "5830b4eca713d9ed154f8d2b500ff141",
       "hash": "d1436d320e993f4c5c6f00812e14a18af41e3229c131d7c199eb0c69e74dfc5292c9cf5b6eb1df82eb96b4e19e64290a79f4da7d2578146ea65ad283394367f2",
       "createdAt": "2026-11-27T10:54:02.958Z",
-      "telegram": null
+      "telegram": {
+        "chatId": 5443875693,
+        "username": "nisan_editz198",
+        "linkedAt": "2026-11-27T10:54:19.566Z"
+      }
     }
   }
 }
